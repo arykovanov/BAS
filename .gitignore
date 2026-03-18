@@ -1,4 +1,6 @@
 *~
+*.o
+*.a
 
 # Local Mako build outputs and the generated per-build encryption key.
 /mako
@@ -9,3 +11,6 @@
 
 # Standalone interpreter build directory.
 /obj/xlua/
+
+/src/opcua*.c
+/src/sqlite*
